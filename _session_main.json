@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "c269f133-0bfd-46a4-9627-22e47d30c545",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug658-rollline03-main\\c269f133-0bfd-46a4-9627-22e47d30c545.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "ef1486cc-fd04-42b2-b572-f6f86a4bac8a",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug658-rollline03-main\\_claude_main.out.txt"
+}
